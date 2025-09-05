@@ -1,0 +1,20 @@
+
+[x] install three.js
+
+[x] create a scene, camera, and renderer
+
+[x] create a plane
+
+[x] modify to test with dat.gui
+
+[ ] add hover effect
+[ ] add html and integrate with js
+
+
+[x] Add Orbit controls
+[x] add mousemove eventlisteneres
+
+[x] normalize mouse coordinates
+[ ] import raycaster
+[ ] test for intersects
+[ ] based off intersected face, change surrounding vertex colors
